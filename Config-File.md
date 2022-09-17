@@ -1,8 +1,8 @@
 # auth
 This is the auth token that you get from here `/etc/pihole/setupVars.conf` it´s called `WEBPASSWORD`.
   
-# multiplier
-The higher the number, the more queries get generated. (This will get reworked to represent the percentage.)
+# percentage_fake_data
+The percentage of fake queries being sent. From 1 - 100, the default is 10.
   
 # client
 The IP-address of the device where the script is running e.g. 127.0.0.1 if it is the pihole itself.
