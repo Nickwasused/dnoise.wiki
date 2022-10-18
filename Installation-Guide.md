@@ -19,9 +19,9 @@ If `python3-venv` is not installed, then install it: `sudo apt install python3-v
 - Install the script dependencies: `pip3 install -r requirements.txt`
 
 Now we need to edit the config file:
-- `cp config.example.json config.json`
+- `cp example.config.ini config.ini`
 - Fill in the value `auth`. You can get the `WEBPASSWORD` from here `sudo cat /etc/pihole/setupVars.conf`
-- `nano config.json`
+- `nano config.ini`
 
 See https://github.com/Nickwasused/dnoise/wiki/Config-File for further information.
 
