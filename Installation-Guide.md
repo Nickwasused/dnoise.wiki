@@ -25,7 +25,7 @@ Now we need to edit the config file:
 
 See https://github.com/Nickwasused/dnoise/wiki/Config-File for further information.
 
-Now you should be able to run the script: `python3 dnoise.py`
+Now you should be able to run the script: `python3 main.py`
 
 # Auto-Start
 
@@ -45,7 +45,7 @@ Type=simple
 User=pi
 Restart=on-failure
 RestartSec=60
-ExecStart=/home/pi/dnoise/bin/python3 /home/pi/dnoise/dnoise.py
+ExecStart=/home/pi/dnoise/bin/python3 /home/pi/dnoise/main.py
 WorkingDirectory=/home/pi/dnoise
 Environment=PYTHONUNBUFFERED=1
 PrivateTmp=true
