@@ -11,7 +11,8 @@ The IP-address of the device where the script is running e.g. 127.0.0.1 if it is
 The IP address of your pihole. E.g. `192.168.1.2`
   
 # network_check_url
-This is the URL where the script is checking if you have a network connection. E.g. `https://google.com`, `https://duckduckgo.com`, `https://twitter.com`
+This is the URL where the script is checking if you have a network connection. E.g. `google.com`, `duckduckgo.com`, `twitter.com`
+This url should not be in your pihole blocklist!
 
 # maximum_network_tries
 This is the number of tries for the network connection check after that the script will exit.
